@@ -30,11 +30,11 @@ npm run build
 
 ## Déploiement
 
-Le workflow .github/workflows/deploy.yml construit le projet à chaque push sur main et tente de le publier sur GitHub Pages.
+Le workflow .github/workflows/deploy.yml construit le projet à chaque push sur main et le publie sur GitHub Pages.
 
-Dans GitHub, ouvrir **Settings → Pages**, puis choisir **GitHub Actions** comme source si GitHub le demande.
+La source de publication GitHub Pages doit être réglée sur **GitHub Actions** dans **Settings → Pages**.
 
-URL attendue du site : https://meysmpoyi.github.io/president-rdc/
+URL du site : https://meysmpoyi.github.io/president-rdc/
 
 ## Principes produit
 
